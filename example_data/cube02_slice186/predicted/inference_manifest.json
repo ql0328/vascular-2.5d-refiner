@@ -1,0 +1,25 @@
+{
+  "checkpoint_filename": "best_finetuned_agunet_25d.pth",
+  "checkpoint_sha256": "e69d0451fc484e4648e565d981bbd45236347dac545636dfc9d4eb6ca587438e",
+  "source_stack_name": "raw",
+  "slice_count": 3,
+  "neighbor_offsets": [
+    -1,
+    0,
+    1
+  ],
+  "boundary_mode": "replicate",
+  "normalization": "shared per-triplet maximum",
+  "model_input_size": [
+    256,
+    256
+  ],
+  "threshold": 0.5,
+  "output_grid": "model",
+  "native_grid_interpolation": null,
+  "postprocessing": "none",
+  "output_values": [
+    0,
+    1
+  ]
+}

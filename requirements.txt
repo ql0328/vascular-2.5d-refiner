@@ -1,0 +1,6 @@
+numpy==2.2.3
+opencv-python==4.11.0.86
+tifffile==2025.2.18
+matplotlib==3.10.0
+# Install a PyTorch build appropriate for your CPU or CUDA platform.
+torch==2.6.0

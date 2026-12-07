@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, cite this repository release and the associated paper when available."
+title: "vascular-2.5d-refiner"
+type: software
+authors:
+  - family-names: Li
+    given-names: Qintong
+version: 0.1.0
+repository-code: "https://github.com/ql0328/vascular-2.5d-refiner"
+url: "https://github.com/ql0328/vascular-2.5d-refiner"
+abstract: "Three-slice 2.5D attention-gated U-Net vascular segmentation refinement for synchrotron X-ray microtomography, with fine-tuning scripts, model weights, an inference example, and reproducible Fig. S1 vascular segment distributions."
+keywords:
+  - vascular segmentation
+  - synchrotron tomography
+  - attention U-Net
+  - 2.5D
+license: Apache-2.0

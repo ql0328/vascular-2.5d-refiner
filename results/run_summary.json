@@ -1,0 +1,73 @@
+{
+  "run_date": "2026-10-27",
+  "model": "original Attention U-Net, initialized from AGUnet_Model00_N2000.pth and fine-tuned with 2.5D neighboring slices",
+  "source_checkpoint_sha256": "b2a7214342c31a3941a6a7dab671dd1833d465dc152d1140e7559926992c0a32",
+  "final_checkpoint_sha256": "e69d0451fc484e4648e565d981bbd45236347dac545636dfc9d4eb6ca587438e",
+  "training_cube": "MKB2Bin401",
+  "validation_cube": "MKB2Bin402",
+  "training_indices": "0,2,...,382 (192 slices)",
+  "model_selection_indices": "0,4,...,380 (96 slices)",
+  "final_evaluation_indices": "0,...,383 (384 slices from validation cube)",
+  "input_slice_offsets": [
+    -1,
+    0,
+    1
+  ],
+  "boundary_mode": "replicate",
+  "input_size": [
+    256,
+    256
+  ],
+  "normalization": "shared per-triplet maximum",
+  "raw_resize": "area",
+  "mask_resize": "nearest",
+  "augmentation": "random horizontal and vertical flips, random 90-degree rotations",
+  "seed": 42,
+  "epochs": 20,
+  "best_epoch": 20,
+  "batch_size": 2,
+  "optimizer": "AdamW",
+  "learning_rate": 0.0001,
+  "loss": "BCEWithLogits plus soft Dice",
+  "probability_threshold": 0.5,
+  "postprocessing": "none",
+  "original_checkpoint_full_validation_cube": {
+    "loss": 2.179039131850004,
+    "dice": 0.042941504530930055,
+    "precision": 0.021941860516866047,
+    "recall": 1.0,
+    "iou": 0.021941860516866047
+  },
+  "fine_tuned_checkpoint_full_validation_cube": {
+    "loss": 0.2708760618697852,
+    "dice": 0.8892980499831419,
+    "precision": 0.8373112082035273,
+    "recall": 0.9481677336399938,
+    "iou": 0.8006630851504711
+  },
+  "comparison_slice_indices_selected_by_mask_area": [
+    186,
+    89,
+    93,
+    2,
+    362
+  ],
+  "hardware": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "software": {
+    "python": "3.10.0",
+    "torch": "2.6.0+cu126",
+    "numpy": "2.2.3",
+    "opencv": "4.11.0",
+    "tifffile": "2025.2.18",
+    "matplotlib": "3.10.0"
+  },
+  "interpretation": "Cube 02 was used for model selection, not independent testing. Images originate from the paper raw imaging data, and masks were annotated by an expert in the research team, as confirmed by the authors. Both cubes appear to come from the same specimen; independent-specimen generalization is not established. The authors confirm that the original checkpoint was not trained on these two mini-cubes; a sample-level original-training manifest is not included.",
+  "author_confirmations": {
+    "recorded_on": "2026-10-29",
+    "source_checkpoint_training": "trained by the submitting researcher",
+    "reference_masks": "annotated by an expert in the research team",
+    "model_to_manuscript_correspondence": "confirmed by the submitting researcher",
+    "training_data_origin": "raw imaging data of the authors' paper",
+    "source_checkpoint_mini_cube_use": "authors confirm the original checkpoint was not trained on the two mini-cubes"
+  }
+}

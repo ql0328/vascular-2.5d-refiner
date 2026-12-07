@@ -1,0 +1,16 @@
+vascular-2.5d-refiner
+Copyright 2026 Qintong Li
+
+The Attention U-Net architecture and the authors' earlier local AGUnet notebooks
+were adapted from Aniket Kolte, "SenNet HOA Seg PyTorch Attention Gated UNet":
+https://www.kaggle.com/code/aniketkolte04/sennet-hoa-seg-pytorch-attention-gated-unet
+
+This repository adds neighboring-slice inputs, mini-cube pairing, documented
+fine-tuning and validation, command-line inference, and reproducibility records.
+
+Upstream notebook code license: Apache License, Version 2.0.
+Confirmed from the source-notebook license screenshot supplied by the authors
+on 2026-10-29. The license text is included in LICENSE.
+
+The exact upstream notebook version and any additional upstream notices remain
+to be recorded. See the README publication checklist for the current status.
